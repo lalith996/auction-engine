@@ -1,0 +1,152 @@
+{
+ "CSK": {
+  "ground": "MA Chidambaram Stadium",
+  "games": 31,
+  "teamGames": 20,
+  "firstInnings": 173,
+  "chaseWins": 61,
+  "pace": 0.68,
+  "spin": 0.57,
+  "scoring": -0.067,
+  "sixes": -0.188,
+  "balls": [
+   3288,
+   1476
+  ]
+ },
+ "DC": {
+  "ground": "Arun Jaitley Stadium",
+  "games": 26,
+  "teamGames": 17,
+  "firstInnings": 193,
+  "chaseWins": 52,
+  "pace": -0.56,
+  "spin": 0.08,
+  "scoring": 0.02,
+  "sixes": 0.064,
+  "balls": [
+   2594,
+   1116
+  ]
+ },
+ "GT": {
+  "ground": "Narendra Modi Stadium",
+  "games": 34,
+  "teamGames": 21,
+  "firstInnings": 192,
+  "chaseWins": 47,
+  "pace": 0.25,
+  "spin": -0.15,
+  "scoring": 0.016,
+  "sixes": -0.005,
+  "balls": [
+   3575,
+   1617
+  ]
+ },
+ "KKR": {
+  "ground": "Eden Gardens",
+  "games": 28,
+  "teamGames": 21,
+  "firstInnings": 190,
+  "chaseWins": 46,
+  "pace": -0.34,
+  "spin": 0.41,
+  "scoring": 0.005,
+  "sixes": 0.077,
+  "balls": [
+   2587,
+   1468
+  ]
+ },
+ "LSG": {
+  "ground": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium",
+  "games": 29,
+  "teamGames": 21,
+  "firstInnings": 175,
+  "chaseWins": 59,
+  "pace": 0.17,
+  "spin": -0.02,
+  "scoring": -0.057,
+  "sixes": -0.167,
+  "balls": [
+   3104,
+   1350
+  ]
+ },
+ "MI": {
+  "ground": "Wankhede Stadium",
+  "games": 28,
+  "teamGames": 21,
+  "firstInnings": 195,
+  "chaseWins": 57,
+  "pace": -0.07,
+  "spin": -0.38,
+  "scoring": 0.027,
+  "sixes": 0.112,
+  "balls": [
+   2977,
+   979
+  ]
+ },
+ "PBKS": {
+  "ground": "Maharaja Yadavindra Singh International Cricket Stadium",
+  "games": 17,
+  "teamGames": 14,
+  "firstInnings": 187,
+  "chaseWins": 53,
+  "pace": -0.1,
+  "spin": 0.44,
+  "scoring": -0.007,
+  "sixes": 0.03,
+  "balls": [
+   1929,
+   654
+  ]
+ },
+ "RCB": {
+  "ground": "M Chinnaswamy Stadium",
+  "games": 24,
+  "teamGames": 17,
+  "firstInnings": 190,
+  "chaseWins": 54,
+  "pace": 0.18,
+  "spin": -0.28,
+  "scoring": 0.007,
+  "sixes": 0.101,
+  "balls": [
+   2582,
+   832
+  ]
+ },
+ "RR": {
+  "ground": "Sawai Mansingh Stadium",
+  "games": 21,
+  "teamGames": 14,
+  "firstInnings": 195,
+  "chaseWins": 57,
+  "pace": -0.7,
+  "spin": -0.11,
+  "scoring": 0.023,
+  "sixes": -0.002,
+  "balls": [
+   2310,
+   863
+  ]
+ },
+ "SRH": {
+  "ground": "Rajiv Gandhi International Stadium",
+  "games": 26,
+  "teamGames": 19,
+  "firstInnings": 195,
+  "chaseWins": 48,
+  "pace": 0.04,
+  "spin": -0.64,
+  "scoring": 0.025,
+  "sixes": 0.007,
+  "balls": [
+   3472,
+   952
+  ]
+ }
+}

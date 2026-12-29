@@ -1,0 +1,230 @@
+{
+ "rel": {
+  "Akash Madhwal": 0,
+  "Aman Khan": 0,
+  "Dian Forrester": 0,
+  "Kuldip Yadav": 0,
+  "Macneil Noronha": 0,
+  "Matt Henry": 0,
+  "Matthew Short": 0,
+  "MS Dhoni": 0,
+  "Prashant Veer": 0,
+  "Spencer Johnson": 0,
+  "Zak Foulkes": 0,
+  "Abhishek Porel": 1,
+  "Ajay Mandal": 1,
+  "Dushmantha Chameera": 1,
+  "Karun Nair": 1,
+  "Mitchell Starc": 1,
+  "Nitish Rana": 1,
+  "Pathum Nissanka": 1,
+  "Rehan Ahmed": 1,
+  "Sahil Parakh": 1,
+  "Connor Esterhuizen": 2,
+  "Luke Wood": 2,
+  "Ishant Sharma": 2,
+  "Kulwant Khejroliya": 2,
+  "Prithviraj Yarra": 2,
+  "Shahrukh Khan": 2,
+  "Ajinkya Rahane": 3,
+  "Akash Deep": 3,
+  "Blessing Muzarabani": 3,
+  "Daksh Kamra": 3,
+  "Luvnith Sisodia": 3,
+  "Matheesha Pathirana": 3,
+  "Mustafizur Rahman": 3,
+  "Navdeep Saini": 3,
+  "Rachin Ravindra": 3,
+  "Rahul Tripathi": 3,
+  "Tejasvi Singh": 3,
+  "Umran Malik": 3,
+  "Anrich Nortje": 4,
+  "Avesh Khan": 4,
+  "George Linde": 4,
+  "Himant Singh": 4,
+  "Matthew Breetzke": 4,
+  "Naman Tiwari": 4,
+  "Wanindu Hasaranga": 4,
+  "AM Ghazanfar": 5,
+  "Atharva Ankolekar": 5,
+  "Danish Malewar": 5,
+  "Deepak Chahar": 5,
+  "Keshav Maharaj": 5,
+  "Krish Bhagat": 5,
+  "Mahipal Lamror": 5,
+  "Mayank Markande": 5,
+  "Mayank Rawat": 5,
+  "Mohammad Izhar": 5,
+  "Robin Minz": 5,
+  "Ruchit Ahir": 5,
+  "Trent Boult": 5,
+  "Lockie Ferguson": 6,
+  "Mitch Owen": 6,
+  "Nehal Wadhera": 6,
+  "Pravin Dubey": 6,
+  "Pyla Avinash": 6,
+  "Vishal Nishad": 6,
+  "Adam Milne": 7,
+  "Emanjot Chahal": 7,
+  "Kuldeep Sen": 7,
+  "Kwena Maphaka": 7,
+  "Ravi Singh": 7,
+  "Shimron Hetmyer": 7,
+  "Tushar Deshpande": 7,
+  "Vignesh Puthur": 7,
+  "Yudhvir Charak": 7,
+  "Jacob Bethell": 8,
+  "Mangesh Yadav": 8,
+  "Richard Gleeson": 8,
+  "Satvik Deswal": 8,
+  "Swapnil Singh": 8,
+  "Vihaan Malhotra": 8,
+  "Amit Kumar": 9,
+  "David Payne": 9,
+  "Dilshan Madushanka": 9,
+  "Gerald Coetzee": 9,
+  "Jaydev Unadkat": 9,
+  "Kamindu Mendis": 9,
+  "Onkar Tarmale": 9,
+  "R.S.Ambrish": 9,
+  "Shivam Mavi": 9,
+  "Travis Head": 9
+ },
+ "leaders": {
+  "Vaibhav Sooryavanshi": [
+   0,
+   776,
+   237.3
+  ],
+  "Shubman Gill": [
+   0,
+   732,
+   163.02
+  ],
+  "Sai Sudharsan": [
+   0,
+   722,
+   157.98
+  ],
+  "Virat Kohli": [
+   0,
+   675,
+   165.84
+  ],
+  "Heinrich Klaasen": [
+   0,
+   624,
+   160
+  ],
+  "Ishan Kishan": [
+   0,
+   602,
+   182.42
+  ],
+  "KL Rahul": [
+   0,
+   593,
+   174.41
+  ],
+  "Abhishek Sharma": [
+   0,
+   563,
+   206.22
+  ],
+  "Mitchell Marsh": [
+   0,
+   563,
+   163.18
+  ],
+  "Jos Buttler": [
+   0,
+   526,
+   152.46
+  ],
+  "Kagiso Rabada": [
+   1,
+   29,
+   9.68
+  ],
+  "Bhuvneshwar Kumar": [
+   1,
+   28,
+   7.95
+  ],
+  "Jofra Archer": [
+   1,
+   25,
+   9.31
+  ],
+  "Anshul Kamboj": [
+   1,
+   21,
+   10.52
+  ],
+  "Rashid Khan": [
+   1,
+   21,
+   9.07
+  ],
+  "Eshan Malinga": [
+   1,
+   20,
+   9.33
+  ],
+  "Mohammed Siraj": [
+   1,
+   19,
+   9.06
+  ],
+  "Rasikh Dar": [
+   1,
+   19,
+   9.45
+  ],
+  "Kartik Tyagi": [
+   1,
+   18,
+   9.76
+  ],
+  "Jason Holder": [
+   1,
+   17,
+   7.56
+  ],
+  "Prince Yadav": [
+   1,
+   16,
+   8.82
+  ],
+  "Prasidh Krishna": [
+   1,
+   16,
+   10.43
+  ],
+  "Dhruv Jurel": [
+   0,
+   515,
+   154.65
+  ],
+  "Prabhsimran Singh": [
+   0,
+   510,
+   168.87
+  ],
+  "Rajat Patidar": [
+   0,
+   501,
+   192.69
+  ],
+  "Shreyas Iyer": [
+   0,
+   498,
+   168.81
+  ],
+  "Cooper Connolly": [
+   0,
+   491,
+   163.12
+  ]
+ }
+}

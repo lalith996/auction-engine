@@ -1,0 +1,14 @@
+{
+  "name": "auction-engine",
+  "private": true,
+  "scripts": {
+    "test": "node --import tsx --test --test-concurrency=3 scripts/*unit.ts",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx scripts/demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.39",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}
